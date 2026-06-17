@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+    <div class="mx-auto w-1/2 p-8 bg-gray-300 rounded-lg">
+        <h1 class="text-3xl font-bold mb-4" data-th-text="${name}">Welcome to the Home Page</h1>
+        <p class="text-lg mb-2">Jujutsu Kaisen : <span class="font-semibold" data-th-text="${jujutsuKaisen}">Saturo Gojo</span></p>
+        <p class="text-lg mb-4">GitHub Repository : <span class="font-semibold" th:text="${githubRepo}"> </span></p>
+
+        <a class="inline-block bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded mb-4" data:th:href="${githubRepo}">Click here to Open</a>
+
+        <p class="text-gray-700 leading-relaxed">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt reprehenderit necessitatibus aperiam possimus voluptas suscipit eos. Facere molestiae eligendi id pariatur vero hic nesciunt at veniam natus fugit! Voluptatem, dolorum omnis accusantium voluptatum atque esse culpa vitae incidunt non mollitia doloribus porro quo aliquid repellat fugiat nulla distinctio ab nobis?</p>
+    </div>
+</body>
+</html>
